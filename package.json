@@ -1,0 +1,14 @@
+{
+  "name": "lnmx-file-organizer",
+  "version": "1.0.1",
+  "description": "Sort a messy folder by file type or date, find duplicate files, and undo any operation",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
