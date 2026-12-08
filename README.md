@@ -2,7 +2,7 @@
 
 > A tool that tidies any messy folder by file type or date, finds duplicate files and moves them aside, and can undo any operation. Nothing is ever deleted: files are only moved.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/file-organizer-tool) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/File_Organizer.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/file-organizer-tool) · [⬇️ Download / تحميل](https://lnmxapp.com/files/File_Organizer.zip)
 
 **Version:** 1.0.1  
 **Language:** JavaScript  
@@ -36,6 +36,6 @@ node index.js
 أداة ترتّب أي مجلد فوضى حسب نوع الملفات أو تاريخها، وتلقى الملفات المكررة وتنقلها جانباً، وتقدر ترجّع أي عملية. ما تحذف شي: الملفات تنتقل فقط.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/file-organizer-tool/releases)
